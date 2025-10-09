@@ -8,3 +8,7 @@ Durante el desarrollo, enfrentaron varios desafíos: la conexión con los servic
 Finalmente, tras semanas de trabajo, lanzaron *GalaxyShop*, una tienda que permite comprar productos exclusivos de forma rápida, segura y con una experiencia personalizada.
 
 ![GalaxyShop](./image/shop.jpg) <!-- Tienda en línea funcionando -->
+
+Ahora los tres amigos siguen mejorando su tienda, agregando nuevas funciones y expandiendo su catálogo a toda la galaxia. 🚀
+
+![Equipo](./image/team.jpg) <!-- Equipo celebrando el lanzamiento -->
