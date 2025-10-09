@@ -5,3 +5,6 @@ Después, se unió *Aileen*, una programadora apasionada por el backend, quien s
 Durante el desarrollo, enfrentaron varios desafíos: la conexión con los servicios de pago, la gestión de inventario y el envío de notificaciones a los usuarios.
 
 ![Problemas](./image/problems.webp) <!-- Equipo resolviendo errores -->
+Finalmente, tras semanas de trabajo, lanzaron *GalaxyShop*, una tienda que permite comprar productos exclusivos de forma rápida, segura y con una experiencia personalizada.
+
+![GalaxyShop](./image/shop.jpg) <!-- Tienda en línea funcionando -->
