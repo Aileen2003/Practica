@@ -18,7 +18,7 @@ Javier decidió invitar a \*Elizabeth\*, una diseñadora con gran talento, para 
 
 
 
-Después, se unió \*Aileen\*, una programadora apasionada por el backend, quien se encargó de implementar la base de datos, el sistema de usuarios y la seguridad de la plataforma.
+Para crear el diseño primero se recolectan todos lo requerimientos solicitados por el cliente, creamos un maquetado de las interfaces que tendrá la aplicación, una vez terminando el maquetado de las funciones y los colores y diseño aprobados entra Aileen, una gran programadora de backend que ahora se encarga ahora del siguiente paso
 
 
 
