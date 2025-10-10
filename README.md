@@ -1,4 +1,6 @@
-\# 🛍️ Historia de la Tienda en Línea "GalaxyShop"
+
+Para crear el diseño primero se recolectan todos lo requerimientos solicitados por el cliente, creamos un maquetado de las interfaces que tendrá la aplicación, una vez terminando el maquetado de las funciones y los colores y diseño aprobados entra Aileen, una gran programadora de backend que ahora se encarga ahora del siguiente paso
+
 
 
 
@@ -7,5 +9,7 @@ Un día \*Javier\*, un joven desarrollador, tuvo la idea de crear una tienda en 
 
 
 !\[Javier](./image/dev1.jpeg) <!-- Javier creando la idea -->
+
+
 
 
